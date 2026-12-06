@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "My last job fired me for being in two places at once. I wasn't \u2014 until they checked.";
+  "I have a photographic memory \u2014 but every time I show someone the photo, it changes.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
