@@ -1,8 +1,8 @@
 # Quantum One-Liner Sprint
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub repo](https://img.shields.io/badge/repo-Wayot07%2Fquantum--one--liner--07dec-blue)](https://github.com/Wayot07/quantum-one-liner-07dec)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Quantum%20One--Liner%20Sprint-7c3aed)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Wayot07/quantum-one-liner-07dec/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Wayot07/quantum-one-liner-07dec/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
 Entry for the [Quantum One-Liner Sprint](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) on make.fun: a tiny Node program that writes one funny line, spoken by a quantum computer, to `entry.txt`.
 
